@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:type="TaskPaneApp">
+  <Id>4a271c8d-4c79-4b6c-a10e-9f4b39b421d3</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>Word Skripsi Agent</ProviderName>
+  <DefaultLocale>id-ID</DefaultLocale>
+  <DisplayName DefaultValue="Word Skripsi Agent"/>
+  <Description DefaultValue="Asisten penulisan skripsi dengan sumber terverifikasi."/>
+  <Requirements>
+    <Sets DefaultMinVersion="1.1">
+      <Set Name="WordApi" MinVersion="1.5"/>
+    </Sets>
+  </Requirements>
+  <IconUrl DefaultValue="https://localhost:5173/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://localhost:5173/icon-80.png"/>
+  <SupportUrl DefaultValue="https://localhost:5173/"/>
+  <AppDomains>
+    <AppDomain>https://localhost:5173</AppDomain>
+  </AppDomains>
+  <Hosts>
+    <Host Name="Document"/>
+  </Hosts>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://localhost:5173/"/>
+  </DefaultSettings>
+  <Permissions>ReadWriteDocument</Permissions>
+</OfficeApp>

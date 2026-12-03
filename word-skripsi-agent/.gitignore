@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+*.log
+logs/
+chat-smoke-test.json
+word-addin/audit-results.json
+.DS_Store

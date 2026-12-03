@@ -1,0 +1,3 @@
+Ganti file instruksi ini dengan PDF pedoman skripsi kampus yang asli.
+Simpan PDF tersebut dengan nama pedoman_skripsi.pdf pada folder ini.
+Backend tidak akan menganggap instruksi placeholder sebagai pedoman.
